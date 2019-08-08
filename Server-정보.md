@@ -81,5 +81,5 @@ WAS 서버에 대한
       2. Access, Refresh Token 전부 Session에 저장.  
         - Session에 저장한 이유는 Cookie로 인해 외부로 노출 되는걸 방지하기 위해서이다.
       3. Access Token은 Cookie에 저장 Refresh Token은 Session에 저장.  
-        - Refresh Token을 Session에 저장한 이유는 해당 Token을 가지고 새로운 Token을 발급 받을수 있기 때문에  
-      Cookie로 인해 외부로 노출 되는걸 방지하기 위해서이다.
+        - Refresh Token을 Session에 저장한 이유는 해당 Token을 가지고 새로운 Token을  
+        발급 받을수 있기 때문에 Cookie로 인해 외부로 노출 되는걸 방지하기 위해서이다.
