@@ -2,12 +2,16 @@
 * [서버 모니터링][serverMonitoring]
 * [API Gateway][apiGateway]
   * [인증][auth]  
-    [로그인][login]
+    [로그인][login]  
+    [Token 검증][tokenValidate]
 
 [servermonitoring]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4/_edit#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
 [apiGateway]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4/_edit#api-gateway
 [auth]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4/_edit#%EC%9D%B8%EC%A6%9D
 [login]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4/_edit#%EB%A1%9C%EA%B7%B8%EC%9D%B8
+[tokenValidate]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4/_edit#token-%EA%B2%80%EC%A6%9D
+
+***
 
 # 서버 모니터링
 * **어플리케이션**  
@@ -37,6 +41,9 @@ WAS 서버에 대한
   * 그 외..
 
   등에 대한 모니터링을 할 수 있다.
+
+***
+
 # API Gateway
 * **어플리케이션**  
   NetFlix Oss Zuul
@@ -73,7 +80,7 @@ WAS 서버에 대한
   * 실패면 그 상태로 사용자에게 실패 응답.
   * 성공이면 요청한 URI를 Member Server로 요청해서 응답 받은걸 사용자에게 보내준다.
 * **비고**  
-  - **Token 저장 장소 설정**  
+  - #### Token 저장 장소 설정  
 
     일반적으로 Token을 Cookie에 저장하는데 저장 장소에 유연성을 위해 저장 방법을 3가지로 구성했다.  
     (여기서 Session은 Spring Session과 Redis를 이용했다.)
@@ -83,3 +90,24 @@ WAS 서버에 대한
       3. Access Token은 Cookie에 저장 Refresh Token은 Session에 저장.  
         - Refresh Token을 Session에 저장한 이유는 해당 Token을 가지고 새로운 Token을  
         발급 받을수 있기 때문에 Cookie로 인해 외부로 노출 되는걸 방지하기 위해서이다.
+
+      application.yml에서 아래와 같이 설정으로 변경한다.        
+    ```
+    tokencontrol:
+      token-control: "cookie"
+    ```
+    token-control에 값으로는
+      * cookie : Token을 Cookie에 저장.
+      * session : Token을 Session에 저장.
+      * cookieSession : Access Token은 Cookie, Refresh Token은 Session에 저장.  
+    
+    총 3개의 값을 지정할 수 있다.  
+### Token 검증
+* **흐름도**  
+<img src="https://i.ibb.co/34B9LcM/API-Gateway-Auth-Validate.png" alt="API-Gateway-Auth-Validate"><br>  
+* **내용**  
+Token에 대한 검증은 Auth Server에 요청하지 않고 API Gateway 내에서 처리한다.  
+Token 검증 로직은 Spring Security Oauth에 Token 검증코드를 발췌하여 동일한 검증 처리를 한다.  
+Auth Server에 요청을 하는 경우는 Token에 대한 검증 에러 중 Token이 만료되었을 경우에만 Token 재발급 요청 하는 경우이다.  
+재발급 받은 Token은 [Token 저장 장소 설정](https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4/_edit#token-%EC%A0%80%EC%9E%A5-%EC%9E%A5%EC%86%8C-%EC%84%A4%EC%A0%95)에 따라 Token을 새로 저장하고
+Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.
