@@ -4,13 +4,14 @@
   * [인증][auth]  
     [로그인][login]  
     [Token 검증][tokenValidate]
+  * [Service Discovery & Client Side Load Balancing][eureka]  
 
 [servermonitoring]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
 [apiGateway]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#api-gateway
 [auth]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EC%9D%B8%EC%A6%9D
 [login]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EB%A1%9C%EA%B7%B8%EC%9D%B8
 [tokenValidate]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#token-%EA%B2%80%EC%A6%9D
-
+[eureka]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#token-%EA%B2%80%EC%A6%9D
 ***
 
 # 서버 모니터링
@@ -110,4 +111,10 @@ Token에 대한 검증은 Auth Server에 요청하지 않고 API Gateway 내에�
 Token 검증 로직은 Spring Security Oauth에 Token 검증코드를 발췌하여 동일한 검증 처리를 한다.  
 Auth Server에 요청을 하는 경우는 Token에 대한 검증 에러 중 Token이 만료되었을 경우에만 Token 재발급 요청 하는 경우이다.  
 재발급 받은 Token은 [Token 저장 장소 설정](https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#token-%EC%A0%80%EC%9E%A5-%EC%9E%A5%EC%86%8C-%EC%84%A4%EC%A0%95)에 따라 Token을 새로 저장하고
-Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.
+Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.  
+## Service Discovery & Client Side Load Balancing
+* **흐름도**  
+<img src="https://i.ibb.co/Hr6gw2b/load.png" alt="load"><br>  
+* **내용**  
+요청에 대해서 Eureka Server에 질의한다. 
+이때 Load Balancing에 대한 기능은 Eureka Server가 담당하고 있으며 Load Balancing 룰에 의해 Service를 응답한다.
