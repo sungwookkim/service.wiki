@@ -117,4 +117,4 @@ Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.
 <img src="https://i.ibb.co/Hr6gw2b/load.png" alt="load"><br>  
 * **내용**  
 요청에 대해서 Eureka Server에 질의한다. 
-이때 Load Balancing에 대한 기능은 Eureka Server가 담당하고 있으며 Load Balancing 룰에 의해 Service를 응답한다.
+이때 Eureka Server에 Ribbon을 통해 Load Balancing이 이뤄지며 룰에 의해 요청에 맞는 Service를 응답한다.
