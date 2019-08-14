@@ -11,7 +11,7 @@
 [auth]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EC%9D%B8%EC%A6%9D
 [login]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EB%A1%9C%EA%B7%B8%EC%9D%B8
 [tokenValidate]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#token-%EA%B2%80%EC%A6%9D
-[eureka]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#token-%EA%B2%80%EC%A6%9D
+[eureka]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#service-discovery--client-side-load-balancing
 ***
 
 # 서버 모니터링
