@@ -117,4 +117,40 @@ Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.
 <img src="https://i.ibb.co/Hr6gw2b/load.png" alt="load"><br>  
 * **내용**  
 요청에 대해서 Eureka Server에 질의한다. 
-이때 Eureka Server에 Ribbon을 통해 Load Balancing이 이뤄지며 룰에 의해 요청에 맞는 Service를 응답한다.
+이때 Eureka Server에 Ribbon을 통해 Load Balancing이 이뤄지며 룰에 의해 요청에 맞는 Service를 응답한다.  
+
+***
+
+# Service Discovery & Client Side Load Balancing
+* **어플리케이션**  
+  NetFlix Oss Eureka & Ribbon
+* **Dependency**
+  <table>
+    <tr>
+        <th>이름</th>
+        <td>Spring cloud Netflix</td>
+        <th>버전</th>
+        <td>2.1.1.RELEASE</td>
+    </tr>
+    <tr>
+        <td colSpan="2">eureka(Service Discovery)</td>
+        <td colSpan="2">1.9.8</td>
+    </tr>
+    <tr>
+        <td colSpan="2">ribbon(Client Side Load Balancing)</td>
+        <td colSpan="2">2.3.0</td>
+    </tr>
+  </table>  
+* **구성**  
+<img src="https://i.ibb.co/mTtgB8c/eureka.png" alt="eureka"><br>  
+* **내용**  
+서버들을 MSA로 구성하게 되면 서비스의 분산 떄문에 무수히 많은 API 서버들이 생성되게 된다.  
+이렇게 생성된 API 서버들은 필요에 의해 서로 다른 API 서버들을 호출을 하여 하나의 프로세스를 처리한다.  
+이때 다른 API 서버들을 호출하기 위해 서버 IP 혹은 Domain 그리고 Port들을 관리를 해줘야 하고    
+분산부하를 위해 Load Balancing을 도입 하려고 한다면 더더욱 많은 관리와 고려사항들을 고민하고 설계해야 한다.  
+
+  위와 같은 운영상의 고려사항과 문제점들을 해소하기 위해 NetFlix의 Eureka를 사용하였다.
+  Eureka는 API 서버의 관리를 IP 혹은 Domain으로 하는게 아니라 Service 단위로 관리를 할 수 있게 해준다.  
+  Service 단위로 관리가 되기 때문에 서로 다른 API 서버들을 호출 할 때에 IP나 Domain으로 호출을 하지 않고 API 서버의 Service명으로 호출을 한다.  
+
+  그리고 Load Balancing는 ribbon을 사용하였다. Service로 그룹화 되어 있는 API 서버를 호출 하게 되면 ribbon이 해당 Service에 API 서버 중 Load Balancing 룰에 의해 API 서버를 선별하게 된다.
