@@ -150,6 +150,6 @@ Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.
 
   위와 같은 운영상의 고려사항과 문제점들을 해소하기 위해 NetFlix의 Eureka를 사용하였다.
   Eureka는 API 서버의 관리를 IP 혹은 Domain으로 하는게 아니라 Service 단위로 관리를 할 수 있게 해준다.  
-  Service 단위로 관리가 되기 때문에 서로 다른 API 서버들을 호출 할 때에 IP나 Domain으로 호출을 하지 않고 API 서버의 Service명으로 호출을 한다. 그리고 이상이 있는 API 서버는 자동으로 해당 Service에서 제외 된다.  
+  Service 단위로 관리가 되기 때문에 서로 다른 API 서버들을 호출 할 때에 IP나 Domain으로 호출을 하지 않고 API 서버의 Service명으로 호출을 한다.  그리고 이상이 있는 API 서버는 자동으로 해당 Service에서 제외 된다.  
   
   그리고 Load Balancing는 ribbon을 사용하였다. Service로 호출 하게 되면 ribbon이 Load Balancing 룰에 의해 Service로 그룹화 되어 있는 API 서버를 선별하여 API 서버를 알려주게 된다.
