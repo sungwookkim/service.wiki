@@ -7,11 +7,11 @@
   * [Load Balancing][eureka]  
 * [Service Discovery & Client Side Load Balancing][eureka&ribbon]
 
-[servermonitoring]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
-[apiGateway]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#api-gateway
-[auth]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EC%9D%B8%EC%A6%9D
-[login]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#%EB%A1%9C%EA%B7%B8%EC%9D%B8
-[tokenValidate]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#token-%EA%B2%80%EC%A6%9D
+[servermonitoring]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
+[apiGateway]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#api-gateway
+[auth]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EC%9D%B8%EC%A6%9D
+[login]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EB%A1%9C%EA%B7%B8%EC%9D%B8
+[tokenValidate]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#token-%EA%B2%80%EC%A6%9D
 [eureka]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#load-balancing
 [eureka&ribbon]: https://github.com/sungwookkim/service/wiki/Server-%EC%A0%95%EB%B3%B4#service-discovery--client-side-load-balancing
 ***
