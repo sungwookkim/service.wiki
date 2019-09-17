@@ -6,6 +6,8 @@
     [Token 검증][tokenValidate]
   * [Load Balancing][eureka]  
 * [Service Discovery & Client Side Load Balancing][eureka&ribbon]
+* [인증서버][authServer]
+* [API Server][apiServer]
 
 [servermonitoring]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
 [apiGateway]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#api-gateway
@@ -14,6 +16,8 @@
 [tokenValidate]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#token-%EA%B2%80%EC%A6%9D
 [eureka]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#load-balancing
 [eureka&ribbon]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#service-discovery--client-side-load-balancing
+[authServer]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EC%9D%B8%EC%A6%9D%EC%84%9C%EB%B2%84
+[apiServer]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#api-server
 ***
 
 # 서버 모니터링
