@@ -155,4 +155,66 @@ Header에 있는 기존 Token 값을 변경 후 Response Server로 요청한다.
   Service 단위로 관리가 되기 때문에 서로 다른 API 서버들을 호출 할 때에 IP나 Domain으로 호출을 하지 않고 API 서버의 Service명으로 호출을 한다.  
   그리고 이상이 있는 API 서버는 자동으로 해당 Service에서 제외 된다.  
   
-  그리고 Load Balancing는 ribbon을 사용하였다. Service로 호출 하게 되면 ribbon이 Load Balancing 룰에 의해 Service로 그룹화 되어 있는 API 서버를 선별하여 API 서버를 알려주게 된다.
+  그리고 Load Balancing는 ribbon을 사용하였다. Service로 호출 하게 되면 ribbon이 Load Balancing 룰에 의해 Service로 그룹화 되어 있는 API 서버를 선별하여 API 서버를 알려주게 된다.  
+
+***
+
+# 인증서버
+* **어플리케이션**  
+  Spring Security
+* **Dependency**
+  <table>
+    <tr>
+        <th>이름</th>
+        <th>버전</th>
+    </tr>
+    <tr>
+        <td>spring-boot-starter-security</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>spring-security-oauth2</td>
+        <td>2.3.5.RELEASE</td>
+    </tr>
+    <tr>
+        <td>spring-security-jwt</td>
+        <td>1.0.10.RELEASE</td>
+    </tr>
+  </table>  
+
+***
+
+# API Server
+* **어플리케이션**  
+  Spring boot
+* **Dependency**
+  <table>
+    <tr>
+        <th>이름</th>
+        <th>버전</th>
+    </tr>
+    <tr>
+        <td>spring-boot-starter-parent</td>
+        <td>2.1.3.RELEASE</td>
+    </tr>
+    <tr>
+        <td>spring-cloud-starter-sleuth</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>spring-boot-starter-actuator</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>spring-cloud-starter-netflix-eureka-client</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>spring-boot-starter-web</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>spring-boot-admin-starter-client</td>
+        <td></td>
+    </tr>
+  </table>  
