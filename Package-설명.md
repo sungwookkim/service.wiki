@@ -5,6 +5,7 @@
 [api]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
 ***
 
+# api
 * **api**  
 실질적으로 api들의 서비스 기능들을 구현하는 패키지로 크게 controller, domain, service로 나누어진다.  
 boot를 시작하는 Application 관련 클래스나 메소드는 존재하지 않으며 web을 제외한 순수 api 로직들로만 구성된다.
