@@ -2,7 +2,7 @@
 # 목차
 * [api][api]
 
-[api]: https://github.com/sungwookkim/service/wiki/Server-%EC%84%A4%EB%AA%85#%EC%84%9C%EB%B2%84-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81
+[api]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#api
 ***
 
 # api
