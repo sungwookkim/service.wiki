@@ -50,7 +50,15 @@ HttpSecurity 객체와 관련된 설정을 하는 패키지
         * **server**  
 API 개발 내에서 사용할 개발 프로퍼티를 로드 하는 패키지
     * **API 서버에 관련된 프로퍼티 파일 모음 패키지**  
-      * 참조 : https://github.com/sungwookkim/service/tree/master/api/api.categories/api.categories.prop/src/main/resources/categoriesProperties
-
+      * [참조] : https://github.com/sungwookkim/service/tree/master/template/api.template/api.prop/src/main/resources/properties
 ***
 
+# default  
+* **default**  
+공용으로 사용되는 클래스들의 패키지  
+  * **entity**  
+공용으로 사용되는 엔티티 클래스 패키지(JPA와는 무관함.)
+  * **prop**  
+Java Config 프로퍼티와 관련된 공용 클래스 주로 추상 클래스나 공통 클래스들로 되어있다.
+  * **util**  
+범용적으로 사용하는 util 클래스 패키지
