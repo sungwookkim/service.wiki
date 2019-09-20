@@ -64,3 +64,15 @@ API 개발 내에서 사용할 개발 프로퍼티를 로드 하는 패키지
 Java Config 프로퍼티와 관련된 공용 클래스 주로 추상 클래스나 공통 클래스들로 되어있다.
   * **util**  
 범용적으로 사용하는 util 클래스 패키지
+***
+
+# server
+* **server**  
+API 서버와는 무관한 어플리케이션성 Server들의 패키지.  
+spring admin, eureka, zuul등의 서버들이 해당 패키지내에 위치해있다.
+  * **admin**  
+spring admin 서버
+  * **eureka**
+eureka 서버
+  * **zuul**
+zuul 서버
