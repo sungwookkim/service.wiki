@@ -3,16 +3,17 @@
 * [api][api]
 * [default][default]
 * [server][server]
+* [template][template]
 
 [api]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#api
 [default]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#default
 [server]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#server
+[template]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85/_edit#template
 ***
 
 # api
-* **api**  
+* **[api](https://github.com/sungwookkim/service/tree/master/template/api.template)**  
 실질적으로 api들의 서비스 기능들을 구현하는 패키지로 크게 controller, domain, service로 나누어진다. boot를 시작하는 Application 관련 클래스나 메소드는 존재하지 않으며 web을 제외한 순수 api 로직들로만 구성된다.  
-[참고] : https://github.com/sungwookkim/service/tree/master/template/api.template
   * **controller**  
 일반적으로 사용하는 controller와 동일한 기능을 한다.
   * **domain**  
@@ -58,7 +59,7 @@ API 개발 내에서 사용할 개발 프로퍼티를 로드 하는 패키지
 ***
 
 # default  
-* **default**  
+* **[default](https://github.com/sungwookkim/service/tree/master/default)**  
 공용으로 사용되는 클래스들의 패키지  
   * **entity**  
 공용으로 사용되는 엔티티 클래스 패키지(JPA와는 무관함.)
@@ -69,12 +70,26 @@ Java Config 프로퍼티와 관련된 공용 클래스 주로 추상 클래스�
 ***
 
 # server
-* **server**  
+* **[server](https://github.com/sungwookkim/service/tree/master/server)**  
 API 서버와는 무관한 어플리케이션성 Server들의 패키지.  
 spring admin, eureka, zuul등의 서버들이 해당 패키지내에 위치해있다.
   * **admin**  
-spring admin 서버
-  * **eureka**
-eureka 서버
-  * **zuul**
+spring admin 서버  
+  * **eureka**  
+eureka 서버  
+  * **zuul**  
 zuul 서버
+***
+
+# template
+* **[template](https://github.com/sungwookkim/service/tree/master/template)**
+API 프로젝트를 만들기 위해서 만든 API 템플릿 프로젝트.  
+신규로 프로젝트를 생성하는 경우 해당 프로젝트를 참고하여 생성하면 된다.
+  * **api.template**  
+api.template를 참고하여 생성할 프로젝트는 api 프로젝트 내에 자식 프로젝트로 생성한다.  
+  * **web.template**  
+web.template를 참고하여 생성할 프로젝트는 web 프로젝트 내에 자식 프로젝트로 생성한다.  
+***
+
+# web
+* **[web](https://github.com/sungwookkim/service/tree/master/web)**
