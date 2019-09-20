@@ -7,8 +7,8 @@
 
 # api
 * **api**  
-실질적으로 api들의 서비스 기능들을 구현하는 패키지로 크게 controller, domain, service로 나누어진다.  
-boot를 시작하는 Application 관련 클래스나 메소드는 존재하지 않으며 web을 제외한 순수 api 로직들로만 구성된다.
+실질적으로 api들의 서비스 기능들을 구현하는 패키지로 크게 controller, domain, service로 나누어진다. boot를 시작하는 Application 관련 클래스나 메소드는 존재하지 않으며 web을 제외한 순수 api 로직들로만 구성된다.  
+[참고] : https://github.com/sungwookkim/service/tree/master/template/api.template
   * **controller**  
 일반적으로 사용하는 controller와 동일한 기능을 한다.
   * **domain**  
