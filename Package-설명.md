@@ -2,9 +2,11 @@
 # 목차
 * [api][api]
 * [default][default]
+* [server][server]
 
 [api]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#api
 [default]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#default
+[server]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#server
 ***
 
 # api
