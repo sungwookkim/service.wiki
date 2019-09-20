@@ -69,7 +69,7 @@ Java Config 프로퍼티와 관련된 공용 클래스 주로 추상 클래스�
 범용적으로 사용하는 util 클래스 패키지
 ***
 
-# server
+# server  
 * **[server](https://github.com/sungwookkim/service/tree/master/server)**  
 API 서버와는 무관한 어플리케이션성 Server들의 패키지.  
 spring admin, eureka, zuul등의 서버들이 해당 패키지내에 위치해있다.
@@ -81,13 +81,15 @@ eureka 서버
 zuul 서버
 ***
 
-# template
-* **[template](https://github.com/sungwookkim/service/tree/master/template)**
-API 프로젝트를 만들기 위해서 만든 API 템플릿 프로젝트.  
+# template  
+* **[template](https://github.com/sungwookkim/service/tree/master/template)**  
+API 프로젝트를 만들기 위한 API 템플릿 프로젝트.  
 신규로 프로젝트를 생성하는 경우 해당 프로젝트를 참고하여 생성하면 된다.
   * **api.template**  
+api에 관련된 기본적인 구조들이 만들어져있는 패키지.  
 api.template를 참고하여 생성할 프로젝트는 api 프로젝트 내에 자식 프로젝트로 생성한다.  
   * **web.template**  
+web에 관련된 기본적인 구조들이 만들어져있는 패키지.  
 web.template를 참고하여 생성할 프로젝트는 web 프로젝트 내에 자식 프로젝트로 생성한다.  
 ***
 
