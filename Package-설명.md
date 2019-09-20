@@ -1,8 +1,9 @@
 팁 : 저장소에 코드들을 편하게 보고자 한다면 크롬에서 octotree 확장 프로그램을 설치하면 화면 왼쪽에 트리형태로 코드들을 볼 수 있다.  
 # 목차
 * [api][api]
-
+* [default][default]
 [api]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#api
+[default]: https://github.com/sungwookkim/service/wiki/Package-%EC%84%A4%EB%AA%85#default
 ***
 
 # api
