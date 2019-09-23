@@ -95,3 +95,6 @@ web.template를 참고하여 생성할 프로젝트는 web 프로젝트 내에 �
 
 # web
 * **[web](https://github.com/sungwookkim/service/tree/master/web)**
+API의 웹서버들의 모음 패키지이다.  
+api 패키지들을 디펜더시 하여 api 서비스를 사용한다.  
+web과 api 패키지를 나눠서 api를 디펜더시 하는 형식으로 구성한 이유는 단일 서비스로 서버들을 사용하게 되면 하드웨어적으로 많은 소모가 될 수 있으므로 하나의 웹서버에 다양한 서비스를 디펜더시 하면서 하드웨어의 소모를 최소화 하기 위한 목적이다.
